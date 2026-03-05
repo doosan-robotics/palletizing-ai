@@ -86,7 +86,18 @@ Column Stack · Full Interlock · Partial Interlock · Brick · Pinwheel · Hybr
 | **Patterns Evaluated** | 10 deterministic patterns |
 | **Tournament Rounds** | 3 adaptive rounds |
 | **Test Suite** | 561+ tests, zero mocks |
-| **Pattern Generation** | <10ms |
+| **Pattern Generation** | under 10ms |
+
+### MuJoCo Shake Simulation
+
+<p align="center">
+  <img src="pics/gifs/column_stack_shake.gif" alt="Column Stack — Shake Test" width="45%">
+  &nbsp;&nbsp;
+  <img src="pics/gifs/pinwheel_shake.gif" alt="Pinwheel — Shake Test" width="45%">
+</p>
+<p align="center">
+  <em>Left: Column Stack &nbsp;|&nbsp; Right: Pinwheel — MuJoCo pallet shake simulation</em>
+</p>
 
 ---
 

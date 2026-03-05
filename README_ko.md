@@ -43,7 +43,7 @@ GENERATE  →  TOURNAMENT (3 rounds)  →  EXPLAIN
 
 | 단계 | 설명 |
 |------|------|
-| **생성** | 10개 적재 패턴의 좌표를 결정론적으로 생성 (<10ms) |
+| **생성** | 10개 적재 패턴의 좌표를 결정론적으로 생성 (10ms 미만) |
 | **토너먼트** | 3라운드 탈락제: R1 (10→5), R2 (5→2), R3 (2→1). 매 라운드마다 MuJoCo 흔들림 + 기울임 테스트 수행. R2부터 Cosmos Reason2가 점수 변별력을 분석하고 다음 라운드 물리 파라미터를 제안 |
 | **설명** | Cosmos Reason2가 우승 패턴에 대해 수송 조건 분석을 포함한 엔지니어링 근거를 생성 |
 
@@ -86,15 +86,26 @@ Column Stack · Full Interlock · Partial Interlock · Brick · Pinwheel · Hybr
 | **평가 패턴** | 10개 결정론적 패턴 |
 | **토너먼트 라운드** | 3라운드 적응형 |
 | **테스트 스위트** | 561+ 테스트, 제로 목 |
-| **패턴 생성** | <10ms |
+| **패턴 생성** | 10ms 미만 |
+
+### MuJoCo 흔들림 시뮬레이션
+
+<p align="center">
+  <img src="pics/gifs/column_stack_shake.gif" alt="Column Stack — 흔들림 테스트" width="45%">
+  &nbsp;&nbsp;
+  <img src="pics/gifs/pinwheel_shake.gif" alt="Pinwheel — 흔들림 테스트" width="45%">
+</p>
+<p align="center">
+  <em>왼쪽: Column Stack &nbsp;|&nbsp; 오른쪽: Pinwheel — MuJoCo 팔레트 흔들림 시뮬레이션</em>
+</p>
 
 ---
 
 ## 데모 영상
 
-[![Demo Video](pics/06_hero_banner.png)](https://www.youtube.com/watch?v=PLACEHOLDER)
+[![Demo Video](pics/06_hero_banner.png)](https://youtu.be/DwwdXYmegcA)
 
-> 🎬 [YouTube에서 보기](https://www.youtube.com/watch?v=PLACEHOLDER) — 2분 30초 풀 파이프라인 데모
+> 🎬 [YouTube에서 보기](https://youtu.be/DwwdXYmegcA) — 2분 30초 풀 파이프라인 데모
 
 ---
 
