@@ -103,7 +103,7 @@ Column Stack · Full Interlock · Partial Interlock · Brick · Pinwheel · Hybr
 
 ## 데모 영상
 
-[![Demo Video](pics/06_hero_banner.png)](https://youtu.be/DwwdXYmegcA)
+[![Demo Video](pics/demo_thumbnail.png)](https://youtu.be/DwwdXYmegcA)
 
 > 🎬 [YouTube에서 보기](https://youtu.be/DwwdXYmegcA) — 2분 30초 풀 파이프라인 데모
 

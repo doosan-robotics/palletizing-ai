@@ -103,7 +103,7 @@ Column Stack · Full Interlock · Partial Interlock · Brick · Pinwheel · Hybr
 
 ## Demo Video
 
-[![Demo Video](pics/06_hero_banner.png)](https://youtu.be/DwwdXYmegcA)
+[![Demo Video](pics/demo_thumbnail.png)](https://youtu.be/DwwdXYmegcA)
 
 > 🎬 [Watch on YouTube](https://youtu.be/DwwdXYmegcA) — 2:30 min demo of the full pipeline
 
