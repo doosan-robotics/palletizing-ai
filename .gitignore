@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+wheels/
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Generated result files (large binaries)
+result/video/*.mp4

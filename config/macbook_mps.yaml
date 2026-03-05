@@ -1,0 +1,8 @@
+cosmos:
+  mode: local
+  model: nvidia/Cosmos-Reason2-8B
+  torch_dtype: float16
+device:
+  backend: mps
+  pytorch_enable_mps_fallback: true
+  mujoco_gl: cgl
